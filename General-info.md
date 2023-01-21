@@ -1,1 +1,1 @@
-here is what we used as a guide when implementing this as a submodule
+here is what we used as a guide when implementing this as a submodule: https://www.andrewhoog.com/post/git-submodule-for-hugo-themes/
